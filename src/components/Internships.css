@@ -1,0 +1,189 @@
+.internships-section {
+  position: relative;
+}
+
+.vertical-timeline {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5em 0;
+}
+
+.vertical-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  height: 100%;
+  width: 4px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #7c3aed 0%, #3b82f6 55%, #38bdf8 100%);
+  box-shadow: 0 0 18px rgba(124, 58, 237, 0.45);
+}
+
+.vertical-timeline-element {
+  position: relative;
+  margin: 2.25em 0;
+}
+
+.vertical-timeline-element::after {
+  content: '';
+  display: table;
+  clear: both;
+}
+
+.vertical-timeline-element:first-child {
+  margin-top: 0;
+}
+
+.vertical-timeline-element:last-child {
+  margin-bottom: 0;
+}
+
+.vertical-timeline-element-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5000ca 0%, #3b82f6 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 4px var(--bg-primary), 0 8px 20px rgba(80, 0, 202, 0.45);
+  z-index: 2;
+}
+
+.vertical-timeline-element-content {
+  position: relative;
+  margin-left: 68px;
+  padding: 26px;
+}
+
+.vertical-timeline-element-content:hover {
+  transform: translateY(-3px);
+}
+
+.vertical-timeline-element-content-arrow {
+  content: '';
+  position: absolute;
+  top: 16px;
+  right: 100%;
+  height: 0;
+  width: 0;
+  border: 8px solid transparent;
+  border-right-color: rgba(139, 92, 246, 0.35);
+}
+
+.timeline-badge {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.2);
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  color: #ddd6fe;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.light-mode .timeline-badge {
+  color: #5000ca;
+  background: rgba(80, 0, 202, 0.1);
+}
+
+.vertical-timeline-element-title {
+  margin: 0 0 4px 0;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--text-primary);
+}
+
+.vertical-timeline-element-subtitle {
+  margin: 0 0 12px 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #93c5fd;
+}
+
+.light-mode .vertical-timeline-element-subtitle {
+  color: #2563eb;
+}
+
+.vertical-timeline-element-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.vertical-timeline-element-date {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline.vertical-timeline--two-columns::before {
+    left: 50%;
+    margin-left: -2px;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element {
+    margin: 3.5em 0;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-icon {
+    width: 56px;
+    height: 56px;
+    left: 50%;
+    margin-left: -28px;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-content {
+    margin-left: 0;
+    width: 44%;
+    padding: 28px;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-content-arrow {
+    top: 22px;
+    left: 100%;
+    right: auto;
+    border-right-color: transparent;
+    border-left-color: rgba(139, 92, 246, 0.35);
+  }
+
+  .vertical-timeline--two-columns .timeline-right .vertical-timeline-element-content {
+    float: right;
+  }
+
+  .vertical-timeline--two-columns .timeline-right .vertical-timeline-element-content-arrow {
+    left: auto;
+    right: 100%;
+    border-left-color: transparent;
+    border-right-color: rgba(139, 92, 246, 0.35);
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-date {
+    position: absolute;
+    top: 14px;
+    left: 124%;
+    width: 100%;
+    margin-top: 0;
+    font-size: 0.95rem;
+  }
+
+  .vertical-timeline--two-columns .timeline-right .vertical-timeline-element-date {
+    left: auto;
+    right: 124%;
+    text-align: right;
+  }
+}

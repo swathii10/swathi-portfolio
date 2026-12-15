@@ -1,0 +1,129 @@
+.education-card {
+  padding: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.education-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.education-icon-box {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.28), rgba(59, 130, 246, 0.28));
+  border: 1px solid rgba(167, 139, 250, 0.38);
+  color: #c4b5fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.light-mode .education-icon-box {
+  color: #5000ca;
+}
+
+.education-spec-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.16);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #93c5fd;
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.light-mode .education-spec-pill {
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.1);
+}
+
+.education-info h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--text-primary);
+}
+
+.education-college {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.education-cgpa-box {
+  position: relative;
+  flex-shrink: 0;
+  width: 128px;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cgpa-ring {
+  width: 128px;
+  height: 128px;
+  transform: rotate(-90deg);
+}
+
+.cgpa-ring-track {
+  stroke: rgba(148, 163, 184, 0.2);
+}
+
+.cgpa-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cgpa-value {
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--text-primary);
+}
+
+.cgpa-caption {
+  margin-top: 4px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #a78bfa;
+  letter-spacing: 0.08em;
+}
+
+.light-mode .cgpa-caption {
+  color: #5000ca;
+}
+
+@media screen and (max-width: 768px) {
+  .education-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px;
+  }
+
+  .education-main {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .education-cgpa-box {
+    align-self: center;
+  }
+}
